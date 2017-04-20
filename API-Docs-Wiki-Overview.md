@@ -37,7 +37,6 @@ var settings = {
     "x-mashape-key": "APIKEY"
   }
 }
-
 $.ajax(settings).done(function (response) {
   console.log(response);
   $("#surfheight").append(response.query.results.channel.surf.height);
@@ -49,7 +48,6 @@ $.ajax(settings).done(function (response) {
 <div id="surfheight"></div>
 </body>
 </html>```
-
 
 ## API User
 The _API User_ documentation must include the following information:
