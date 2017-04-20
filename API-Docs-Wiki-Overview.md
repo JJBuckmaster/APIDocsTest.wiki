@@ -22,7 +22,8 @@ Here are some example error codes:
 
 Here is an example code sample:
 
-```<!DOCTYPE html>
+```javascript
+<!DOCTYPE html>
 <head>
 <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script>
 <script>
