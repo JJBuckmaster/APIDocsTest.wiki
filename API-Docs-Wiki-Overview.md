@@ -22,8 +22,7 @@ Here are some example error codes:
 
 Here is an example code sample:
 
-```javascript
-<!DOCTYPE html>
+```<!DOCTYPE html>
 <head>
 <script src="http://code.jquery.com/jquery-2.1.1.min.js"></script>
 <script>
@@ -48,7 +47,7 @@ $.ajax(settings).done(function (response) {
 <h2>Surf Height</h2>
 <div id="surfheight"></div>
 </body>
-</html>```
+```</html>
 
 ## API User
 The _API User_ documentation must include the following information:
