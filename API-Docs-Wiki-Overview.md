@@ -13,10 +13,10 @@ The _API Reference_ documentation must include the following information:
 6. Status and error codes.
 
 Here are some example error codes:
-| Error code | Description |
-| ---------- | ----------- |
-| 400 | The query is malformed; the message will give further details of how. |
-| 4112 | The beach ID was not found in the lookup. |
+|Error code|Description|
+|----------|-----------|
+|400|The query is malformed; the message will give further details of how.|
+|4112|The beach ID was not found in the lookup.|
 
 7. Code sample.
 
