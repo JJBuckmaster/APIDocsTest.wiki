@@ -16,7 +16,7 @@ The _API Reference_ documentation must include the following information:
 ## API User
 The _API User_ documentation must include the following information:
 * Overview
-* Getting started
+* Getting started - inc 'Hello World' tutorial?
 * Authorization keys
 * Response and error codes
 * Code samples and tutorials
