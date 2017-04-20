@@ -47,7 +47,8 @@ $.ajax(settings).done(function (response) {
 <h2>Surf Height</h2>
 <div id="surfheight"></div>
 </body>
-```</html>
+</html>
+```
 
 ## API User
 The _API User_ documentation must include the following information:
