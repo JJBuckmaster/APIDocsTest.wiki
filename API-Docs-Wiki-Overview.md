@@ -36,9 +36,9 @@ var settings = {
     "accept": "application/json",
     "x-mashape-key": "APIKEY"
   }
-}```
+}
 
-```$.ajax(settings).done(function (response) {
+$.ajax(settings).done(function (response) {
   console.log(response);
   $("#surfheight").append(response.query.results.channel.surf.height);
 });
